@@ -1,2 +1,5 @@
 mediapipe
 opencv-python
+pyautogui
+comtypes
+pycaw
